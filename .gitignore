@@ -1,4 +1,4 @@
 .env
 .cache/
 __pycache__/
-*.py[cod]
+*.py[cod]urlaubsvideo/*.mp4
